@@ -64,12 +64,12 @@ def generate_calendar_dates():
 
     current_year = datetime.now().year
 
-    # Generate from current year through 1 years ahead
+    # Same period as calendar.txt: current year and the next (range excludes the end)
     start_year = current_year
     end_year = current_year + 1
 
     co_holidays = holidays.CO(
-        years=range(start_year, end_year)
+        years=range(start_year, end_year + 1)
     )
 
     rows = []
