@@ -66,3 +66,7 @@ python3 -m unittest discover -s research/tests -v
 ```
 
 Files: static JSON status sample (public line status only), audit JSON (counts, mapping, coarse scheduling screen), offline Python auditor and unit tests. No vehicle identifiers or personal data collected. Release is mutable; compare digest before reproducing.
+
+## Follow-up observations
+
+See [2026-12-27 follow-up](realtime-followup.md) for two further status samples (all six cable lines changed to normal by 15:39 Colombia time), Muuf's official GTFS product information and posted terms, and the Colectivos frequency/crosswalk audit. No production feed or Muuf automated access.

@@ -52,3 +52,5 @@ Use region + agency + route source ID + pattern/direction, with stop order and g
 python3 research/tools/audit_muuf_xapk.py /path/to/Muuf_+Real-time+Transit_2.0.1_APKPure.xapk
 python3 -m unittest discover -s research/tests -v
 ```
+
+Follow-up: [official website and terms](realtime-followup.md#muuf-official-website-follow-up) confirm GTFS features and posted access restrictions; do not make automated Muuf API requests without written authorization.
