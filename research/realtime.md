@@ -13,8 +13,8 @@ Research only; no automated polling, production publication or modification of t
 | District GTPC | [District 2025 management report, p. 309](https://www.medellin.gov.co/es/wp-content/uploads/2025/11/InfoGestionRdC-2025P-Consolidado-14112025.pdf#page=309) | Fleet management reports vehicle location and operational data; no public passenger API established. Do not access fleet management systems. |
 | SIMOC / geodata | [SIMOC](https://www.medellin.gov.co/es/secretaria-de-movilidad/sistema-de-informacion-a-la-movilidad-del-ciudadano/), [ArcGIS](https://www.medellin.gov.co/servidormapas/rest/services/transporte/VM_Movilidad/MapServer), [MEData](https://www.medellin.gov.co/es/transparencia/medata/) | Route/stop and other mobility data; not verified realtime vehicle telemetry. |
 
-No relevant APK/XAPK was found in the user's Library title search (Medellin, Metro de Medellín, Cívica, Muuf). No APK was downloaded or reverse engineered. No native GTFS-RT endpoint verified. This is not a claim none exists.
-Do not infer data transfer rights from rider-facing visibility. The next APK priority is Tu Cívica, then Muuf. Only public passenger information; no authentication bypass, account/payment inspection or operational/admin endpoint probing.
+At initial discovery no relevant APK/XAPK was found in the user's Library title search (Medellin, Metro de Medellín, Cívica, Muuf). Subsequent user upload of Tu Cívica 1.0.22 was examined offline: see [APK follow-up](tu-civica-apk.md). No native GTFS-RT endpoint verified. This is not a claim none exists.
+Do not infer data transfer rights from rider-facing visibility. Muuf is the next APK priority; Tu Cívica's dedicated line-info base and train proximity strings were identified, but no public arrival API was verified. Only public passenger information; no authentication bypass, account/payment inspection or operational/admin endpoint probing.
 
 ## 2. Public line status endpoint — verified directly
 
