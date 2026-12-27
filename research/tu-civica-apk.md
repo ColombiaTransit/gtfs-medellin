@@ -27,7 +27,7 @@ The official website endpoint `https://www.metrodemedellin.gov.co/_hcms/api/sema
 - Contact Metro de Medellín for the documented passenger-data interface, authentication policy where applicable, usage limits and reuse permission. Request a sample of station arrival predictions with timestamps and direction identifiers.
 - If legitimately available, inspect passenger-only network traffic via normal app usage with user consent and without capturing credentials, account details or payments. Stop if unavailable or access restricted.
 - Crosswalk actual station and line IDs against the published static feed, assess whether trip identity or frequency-trip descriptors can be supported, and compare predictions to observed arrivals.
-- Muuf remains a separate bus/GPS candidate; APK not yet supplied.
+- Muuf remains a separate bus/GPS candidate; subsequently supplied and examined in [Muuf APK audit](muuf-apk.md).
 
 ## Reproduce static evidence
 
