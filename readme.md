@@ -49,3 +49,7 @@ The generated exceptions automatically:
 - Add holiday service (`Domingo-Festivo`)
 
 No manual holiday maintenance is required.
+
+## Realtime research
+
+See [Medellín line-status and realtime discovery](research/realtime.md) for the public status API, GTFS route crosswalk and remaining gaps. No realtime feed is published by this pipeline.
