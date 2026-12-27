@@ -1,0 +1,74 @@
+{
+  "sha256": "4c4ae945ce1b20a53ead9964cb09232bffab132ca60f407888a1e1063726763f",
+  "source": "https://github.com/ColombiaTransit/gtfs-medellin-colectivos/releases/download/latest/gtfs-medellin-colectivos.zip",
+  "route_count": 47,
+  "short_name_groups": 42,
+  "duplicate_groups": {
+    "007": [
+      {
+        "route_id": "C3-007",
+        "agency_id": "mdo",
+        "route_long_name": "La Palma - Loma de Los Bernal"
+      },
+      {
+        "route_id": "C6-007",
+        "agency_id": "sao6",
+        "route_long_name": "Cataluña - Estación Alpujarra"
+      }
+    ],
+    "005": [
+      {
+        "route_id": "C3-005",
+        "agency_id": "mdo",
+        "route_long_name": "UDM - Aguas Frías"
+      },
+      {
+        "route_id": "C6-005",
+        "agency_id": "sao6",
+        "route_long_name": "Vergel - Estación San Antonio"
+      }
+    ],
+    "006": [
+      {
+        "route_id": "C3-006",
+        "agency_id": "mdo",
+        "route_long_name": "UDM - Las Violetas - Villacafé"
+      },
+      {
+        "route_id": "C6-006",
+        "agency_id": "sao6",
+        "route_long_name": "Villa Liliam - Estación Alejandro Echavarría"
+      }
+    ],
+    "002": [
+      {
+        "route_id": "C3-002",
+        "agency_id": "mdo",
+        "route_long_name": "Aguacatala - Unicentro"
+      },
+      {
+        "route_id": "C6-002",
+        "agency_id": "sao6",
+        "route_long_name": "Versalles - Punto Cero - Estación Hospital"
+      }
+    ],
+    "001": [
+      {
+        "route_id": "C3-001",
+        "agency_id": "mdo",
+        "route_long_name": "Aguacatala - Santa Gema"
+      },
+      {
+        "route_id": "C6-001",
+        "agency_id": "sao6",
+        "route_long_name": "Santa Rita - Estación Acevedo"
+      }
+    ]
+  },
+  "agency_short_name_duplicate_group_count": 0,
+  "trip_count": 267,
+  "frequency_rows": 1208,
+  "frequency_trip_count": 267,
+  "frequency_trip_count_in_trips": 267,
+  "notes": "Static feed only; no Muuf data matched."
+}

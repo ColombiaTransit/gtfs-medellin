@@ -1,0 +1,30 @@
+{
+  "xapk_sha256": "b7805a9ce58f6238a0dd39a7b97af2bc5fb62186a6391c656dfe8c270799d95a",
+  "package": "com.co.civica.tucivica",
+  "version": "1.0.22",
+  "version_code": "22",
+  "base_apk_sha256": "e34495fa60986c1b88860b8082a4ee8cd0e40e9ff44a36089ee21be7803e9a11",
+  "split_configs": [
+    "config.en",
+    "config.xxhdpi",
+    "config.arm64_v8a"
+  ],
+  "dex_exact_string_hits": {
+    "classes.dex": [
+      "https://api-metro-lines-info.civica.com.co/",
+      "semaforos",
+      "estados",
+      "lineaId",
+      "stations",
+      "supportsTrainProximity",
+      "[Pantalla] selectedStationId=",
+      " -> lineas disponibles="
+    ],
+    "classes2.dex": []
+  },
+  "resource_string_hits": [
+    "ic__tiemposdellegada",
+    "Estado de las líneas"
+  ],
+  "limitations": "String presence only; no route, schema, authentication or live data verified. No APK executed."
+}

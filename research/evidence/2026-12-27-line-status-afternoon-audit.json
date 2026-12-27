@@ -1,0 +1,160 @@
+{
+  "observed_at": "2026-12-27T20:39:34.714069+00:00",
+  "local_time": "2026-12-27T15:39:34.714069-05:00",
+  "sha256": "4d0c813e5713ade6cf81ed26beeff1faeab9d030a2b94ebaab98cfb2a2ac5670",
+  "route_count": 12,
+  "stop_count": 110,
+  "trip_count": 68445,
+  "active_service_ids": [
+    "Domingo-Festivo"
+  ],
+  "active_trip_count": 17845,
+  "matched": 12,
+  "lines": [
+    {
+      "line": "A",
+      "status_id": "2",
+      "route_id": "LA",
+      "match_count": 1,
+      "static_window_seconds": [
+        17383,
+        80902
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "B",
+      "status_id": "2",
+      "route_id": "LB",
+      "match_count": 1,
+      "static_window_seconds": [
+        17203,
+        81028
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "H",
+      "status_id": "2",
+      "route_id": "LH",
+      "match_count": 1,
+      "static_window_seconds": [
+        32403,
+        81885
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "J",
+      "status_id": "2",
+      "route_id": "LJ",
+      "match_count": 1,
+      "static_window_seconds": [
+        32403,
+        82304
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "K",
+      "status_id": "2",
+      "route_id": "LK",
+      "match_count": 1,
+      "static_window_seconds": [
+        30603,
+        82095
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "L",
+      "status_id": "2",
+      "route_id": "LL",
+      "match_count": 1,
+      "static_window_seconds": [
+        30603,
+        65705
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "M",
+      "status_id": "2",
+      "route_id": "LM",
+      "match_count": 1,
+      "static_window_seconds": [
+        32403,
+        81814
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "P",
+      "status_id": "2",
+      "route_id": "LP",
+      "match_count": 1,
+      "static_window_seconds": [
+        32403,
+        82277
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "T",
+      "status_id": "2",
+      "route_id": "TA",
+      "match_count": 1,
+      "static_window_seconds": [
+        18003,
+        81629
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "O",
+      "status_id": "2",
+      "route_id": "LO",
+      "match_count": 1,
+      "static_window_seconds": [
+        17403,
+        82904
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "1",
+      "status_id": "2",
+      "route_id": "L1",
+      "match_count": 1,
+      "static_window_seconds": [
+        17403,
+        81500
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    },
+    {
+      "line": "2",
+      "status_id": "2",
+      "route_id": "L2",
+      "match_count": 1,
+      "static_window_seconds": [
+        17403,
+        81871
+      ],
+      "inside_static_window": true,
+      "decision": "normal_status_only"
+    }
+  ],
+  "limits": "same-day static span only; no incident, freshness, trip or GPS proof; no GTFS-RT emitted"
+}

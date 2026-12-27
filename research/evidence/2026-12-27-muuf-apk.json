@@ -1,0 +1,72 @@
+{
+  "xapk_sha256": "0f6abdd78ebb174b26f036a04446a1cd1cb1c103534b82b288b37d800c73b02b",
+  "package": "com.sonar.muuf",
+  "version": "2.0.1",
+  "version_code": "210007",
+  "base_sha256": "584e3f758a6ebab593281fe31823823360d24bd956f124847f427da56c103d2a",
+  "arm64_split_sha256": "dac8c36ff5e592400c2d71896b4236e63869df2a21c7c6d83dbf9faa2c920b1c",
+  "libapp_sha256": "240c2daec234f8fe3602bed4e1d9180e1c8d1a2ce8ecf7f5da9807a7cabd8777",
+  "flutter_assets_present": true,
+  "hits": {
+    "backend": [
+      "https://api.muuf.app/v2",
+      "graphql-transport-ws",
+      "GraphQLWebSocketChannel"
+    ],
+    "region_and_static_models": [
+      "Query$Regiones$regions",
+      "Query$LocalizarRegion$locateRegion",
+      "Query$ExisteRegion$region",
+      "Query$VersionRegion$region$version",
+      "Query$RutasRegion$region$routes",
+      "Query$RutasRegion$region$routes$agency",
+      "Query$RutasRegion$region$routes$patterns",
+      "Query$DetalleRuta$region$route$patterns$shape",
+      "Query$DetalleRuta$region$route$patterns$stops$location",
+      "Query$DetalleRuta$region$route$patterns$services$calendar",
+      "Query$DetalleRuta$region$route$patterns$services$frequencies",
+      "Query$ParaderosRegion$region$stops$items$location",
+      "Query$ParaderosRegion$region$stops$items$routes"
+    ],
+    "live_models": [
+      "Subscription$VehiculosRuta",
+      "Subscription$VehiculosRuta$routeVehicles",
+      "Subscription$VehiculosRuta$routeVehicles$realtime",
+      "Subscription$VehiculosRuta$routeVehicles$vehicles",
+      "Subscription$VehiculosRuta$routeVehicles$vehicles$position",
+      "Subscription$VehiculosRuta$routeVehicles$vehicles$progress",
+      "Subscription$VehiculosRuta$routeVehicles$vehicles$progress$lastStop",
+      "Subscription$VehiculosRuta$routeVehicles$vehicles$progress$nextStop",
+      "Query$PlanViaje$region$tripPlan$itineraries$legs$vehicle"
+    ],
+    "standalone_candidate_fields": [
+      "regionCode",
+      "routeId",
+      "patternId",
+      "vehicleId",
+      "latitude",
+      "longitude",
+      "bearing",
+      "speed",
+      "heading",
+      "timestamp",
+      "sourceTimeStamp",
+      "realtimeEnabled",
+      "etaSeconds",
+      "headwaySeconds",
+      "stopSequence",
+      "lastStop",
+      "nextStop",
+      "arrival",
+      "direction",
+      "coordinates"
+    ],
+    "eta_ui_symbols": [
+      "BaseEta",
+      "EtaBus",
+      "etasDelParadero",
+      "textoEta"
+    ]
+  },
+  "limits": "Exact string presence only. Model names are not a verified wire schema. Standalone fields may have unrelated meanings."
+}
